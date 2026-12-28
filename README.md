@@ -53,6 +53,7 @@ Whether you're an AI researcher, hobbyist, or someone pushing the boundaries of 
 - [**ComfyUI-GGUF**](https://github.com/city96/ComfyUI-GGUF): GGUF Quantization support for native ComfyUI models
 - [**ComfyUI-Copilot**](https://github.com/AIDC-AI/ComfyUI-Copilot): Your Intelligent Assistant for Comfy-UI.
 - [**Video Generation Nodes for EasyAnimate**](https://github.com/aigc-apps/EasyAnimate): Video Generation Nodes for EasyAnimate, which suppors text-to-video, image-to-video, video-to-video and different controls.
+- [**ComfyUI-WanYou-API**](https://github.com/wyun100/ComfyUI-WanYou-API): Zero-VRAM pay-as-you-go API custom nodes for ByteDance Seedance 2.6 (up to 4K), Alibaba Wan 3.0, Kling 4.5, MiniMax H3, and Seedream 5.5 with shot-to-shot continuity and 15-node multi-shot workflows.
 - [**rgthree's ComfyUI Nodes**](https://github.com/rgthree/rgthree-comfy): Nodes: Seed, Reroute, Context, Lora Loader Stack, Context Switch, Fast Muter. These custom nodes helps organize the building of complex workflows.
 - [**ComfyUI-SUPIR**](https://github.com/kijai/ComfyUI-SUPIR): Wrapper nodes to use SUPIR upscaling process in ComfyUI
 - [**ComfyUI-LivePortraitKJ**](https://github.com/kijai/ComfyUI-LivePortraitKJ): Nodes for [a/LivePortrait](https://github.com/KwaiVGI/LivePortrait)
